@@ -117,8 +117,7 @@ Apache Cassandra is a distributed NoSQL database designed to manage large amount
 
 **Key Features:**
 
-- Distributed peer-to-peer architecture.
-- No single master node.
+- Distributed peer-to-peer architecture(model where every participating node acts as both a client and a server).
 - Supports horizontal scalability.
 - Provides replication across multiple nodes.
 - Supports tunable consistency levels.
